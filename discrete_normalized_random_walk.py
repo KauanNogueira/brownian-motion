@@ -13,9 +13,6 @@ for i in range(0, 200, 20):
        pts.append([i+10, j+10]) 
 
 pts = np.array(pts, float)
-# plt.plot(pts[:, 0], pts[:, 1], 'o')
-# plt.margins(margin)
-
 dr = np.random.normal(size=2)
 unit_dr = dr/(np.linalg.norm(dr))
 
